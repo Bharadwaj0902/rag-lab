@@ -1,4 +1,4 @@
-"""Read committed Git objects without importing or executing project sources."""
+
 import ast
 from functools import lru_cache
 import importlib
