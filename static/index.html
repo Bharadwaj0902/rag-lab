@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Local search</title>
+  <link href="/static/style.css" rel="stylesheet">
+  <script src="/static/ui.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="brand" id="brand"></a>
+      <nav aria-label="Apps"><a href="/gitcontext">GitContext</a><a href="/lecturelens">LectureLens</a></nav>
+      <span class="local"><i></i> On this device</span>
+    </div>
+  </header>
+  <main>
+    <aside>
+      <div class="cap" id="scope"></div>
+      <h2 id="collection">Preparing your sample…</h2>
+      <div id="meta" class="small"></div>
+      <button id="switch" class="outline" disabled></button>
+      <button id="demo" class="quiet" hidden>Restore sample</button>
+      <section id="library" hidden>
+        <div class="cap">Indexed files</div>
+        <ul id="files"></ul>
+      </section>
+      <section id="recent" hidden>
+        <div class="cap">Recent questions</div><div id="previous"></div>
+      </section>
+    </aside>
+    <article>
+      <div class="kicker"><span class="pill"></span><span id="tagline"></span></div>
+      <h1></h1>
+      <p class="lead"></p>
+      <form id="query">
+        <textarea required aria-label="Question" maxlength="400" rows="2" id="prompt" disabled></textarea>
+        <div class="row">
+          <label class="toggle" title="Also draft a short answer with Qwen. This takes a few extra seconds.">
+            <input type="checkbox" id="writer"> Include AI summary
+          </label>
+          <button id="ask" class="primary" disabled>Ask</button>
+        </div>
+      </form>
+      <div id="status" role="status"></div>
+      <section id="suggestions"><div class="cap">Try a question</div><div id="ideas"></div></section>
+      <section id="results" hidden>
+        <div class="row"><h2 id="answerTitle"></h2><span id="speed"></span></div>
+        <div id="draft"></div>
+        <div id="source"></div>
+        <div id="player"></div>
+        <div id="more"></div>
+      </section>
+    </article>
+  </main>
+  <dialog id="dialog">
+    <form id="import">
+      <div class="row"><h2 id="importTitle"></h2><button class="quiet" type="button" aria-label="Close" id="cancel">✕</button></div>
+      <p id="help"></p>
+      <input id="input" required>
+      <div class="small" id="limits"></div>
+      <button class="primary" id="submit">Build index</button>
+    </form>
+  </dialog>
+</body>
+</html>

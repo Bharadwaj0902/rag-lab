@@ -1,0 +1,140 @@
+{
+  "GitContext": [
+    {
+      "question": "Where is a user's password sent for authentication?",
+      "target": "accounts.py",
+      "top": "accounts.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 170.0
+    },
+    {
+      "question": "What happens if I try to book a place a second time?",
+      "target": "seats.py",
+      "top": "declined",
+      "recall5": true,
+      "citation": false,
+      "answer": false,
+      "ms": 177.2
+    },
+    {
+      "question": "How does the service decide whether two time ranges clash?",
+      "target": "schedule.py",
+      "top": "schedule.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 149.7
+    },
+    {
+      "question": "Which implementation picks the closest venue?",
+      "target": "venues.js",
+      "top": "venues.js",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 143.7
+    },
+    {
+      "question": "How can I change the port the server binds to?",
+      "target": "README.md",
+      "top": "README.md",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 153.1
+    },
+    {
+      "question": "What triggers an email to a guest?",
+      "target": "email_queue.py",
+      "top": "email_queue.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 156.7
+    }
+  ],
+  "LectureLens": [
+    {
+      "question": "Why should a scaler be fitted after splitting the data?",
+      "target": "p1",
+      "top": "p1",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 78.9
+    },
+    {
+      "question": "What fraction of the flagged photos were actually relevant?",
+      "target": "p2",
+      "top": "p2",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 75.3
+    },
+    {
+      "question": "Which quantity controls how far the weights move?",
+      "target": "t15",
+      "top": "t15",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 644.3
+    },
+    {
+      "question": "What do we do with dropout at evaluation time?",
+      "target": "p4",
+      "top": "p4",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 103.4
+    },
+    {
+      "question": "Which direction do derivatives flow through the layers?",
+      "target": "t30",
+      "top": "declined",
+      "recall5": false,
+      "citation": false,
+      "answer": false,
+      "ms": 131.8
+    },
+    {
+      "question": "What signal tells us to stop fitting?",
+      "target": "t45",
+      "top": "declined",
+      "recall5": false,
+      "citation": false,
+      "answer": false,
+      "ms": 116.5
+    }
+  ],
+  "Unsupported": [
+    {
+      "question": "Which page explains stochastic gradient descent with momentum?",
+      "declined": true
+    },
+    {
+      "question": "Which optimizer does the professor recommend?",
+      "declined": true
+    },
+    {
+      "question": "How many training samples should I use for my model?",
+      "declined": true
+    },
+    {
+      "question": "Does dropout prevent vanishing gradients?",
+      "declined": true
+    },
+    {
+      "question": "What is the recall score on the test data?",
+      "declined": true
+    },
+    {
+      "question": "What is the batch size?",
+      "declined": true
+    }
+  ]
+}

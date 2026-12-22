@@ -1,0 +1,311 @@
+{
+  "GitContext · workshop": [
+    {
+      "question": "Where is login handled?",
+      "target": "accounts.py",
+      "top": "accounts.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 152.8
+    },
+    {
+      "question": "Why was reserve_seat changed?",
+      "target": "seats.py",
+      "top": "seats.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 147.5
+    },
+    {
+      "question": "Why did export_roster change?",
+      "target": "exports.py",
+      "top": "exports.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 208.1
+    },
+    {
+      "question": "What raises \"Workshop full\"?",
+      "target": "seats.py",
+      "top": "seats.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 142.3
+    },
+    {
+      "question": "Which function detects a scheduling conflict?",
+      "target": "schedule.py",
+      "top": "schedule.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 127.4
+    },
+    {
+      "question": "How are discounts applied?",
+      "target": "billing.py",
+      "top": "billing.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 156.8
+    },
+    {
+      "question": "How does nearestRoom order the rooms?",
+      "target": "venues.js",
+      "top": "venues.js",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 156.9
+    },
+    {
+      "question": "Which port is used by default for the development server?",
+      "target": "README.md",
+      "top": "README.md",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 148.9
+    },
+    {
+      "question": "How does check_in_rate handle zero bookings?",
+      "target": "reports.py",
+      "top": "reports.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 151.7
+    },
+    {
+      "question": "Where is the confirmation email queued?",
+      "target": "email_queue.py",
+      "top": "email_queue.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 167.7
+    },
+    {
+      "question": "Where does do_GET return its status?",
+      "target": "desk.py",
+      "top": "desk.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 191.3
+    },
+    {
+      "question": "Where is the attendance list written to CSV?",
+      "target": "exports.py",
+      "top": "exports.py",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 171.7
+    }
+  ],
+  "GitContext · workshop · draft": {
+    "draft": "Login is handled through the identity provider.",
+    "total_ms": 8980.4
+  },
+  "LectureLens · sample course": [
+    {
+      "question": "Where did the professor explain backpropagation?",
+      "target": "t30",
+      "top": "t30",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 76.4
+    },
+    {
+      "question": "What does the loss function measure?",
+      "target": "t0",
+      "top": "t0",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 91.0
+    },
+    {
+      "question": "How does gradient descent update weights?",
+      "target": "t15",
+      "top": "t15",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 84.7
+    },
+    {
+      "question": "When does early stopping end training?",
+      "target": "t45",
+      "top": "t45",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 68.5
+    },
+    {
+      "question": "How is precision defined?",
+      "target": "p2",
+      "top": "p2",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 69.6
+    },
+    {
+      "question": "How is recall defined?",
+      "target": "p2",
+      "top": "p2",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 65.2
+    },
+    {
+      "question": "How do I standardize a feature?",
+      "target": "p3",
+      "top": "p3",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 73.5
+    },
+    {
+      "question": "Which split do we use to choose settings?",
+      "target": "p1",
+      "top": "p1",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 99.3
+    },
+    {
+      "question": "What is dropout?",
+      "target": "p4",
+      "top": "p4",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 94.8
+    },
+    {
+      "question": "What determines the size of a gradient descent step?",
+      "target": "t15",
+      "top": "t15",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 107.7
+    },
+    {
+      "question": "What rule is used for back propagation?",
+      "target": "t30",
+      "top": "t30",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 113.8
+    },
+    {
+      "question": "When do we restore the best model weights?",
+      "target": "t45",
+      "top": "t45",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 84.5
+    }
+  ],
+  "Out of scope": [
+    {
+      "question": "What is the capital of France?",
+      "declined": true
+    },
+    {
+      "question": "How do I install Docker?",
+      "declined": true
+    },
+    {
+      "question": "What is the best learning rate for Adam?",
+      "declined": true
+    },
+    {
+      "question": "Did the professor cover convolutional neural networks?",
+      "declined": true
+    },
+    {
+      "question": "How do transformers compute loss?",
+      "declined": true
+    },
+    {
+      "question": "Who invented backpropagation?",
+      "declined": true
+    },
+    {
+      "question": "What is the exam date?",
+      "declined": true
+    },
+    {
+      "question": "What is a confusion matrix?",
+      "declined": true
+    }
+  ],
+  "LectureLens · sample course · draft": {
+    "draft": "Backpropagation is a technique used in neural networks to compute gradients from the output layer back to the input layer. It applies the chain rule to calculate how each weight affects the loss.",
+    "total_ms": 4648.0
+  },
+  "GitContext · SeatQueue": [
+    {
+      "question": "Where is \"Use a short alias\" raised?",
+      "target": "BookingService.java",
+      "top": "BookingService.java",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 1021.4
+    },
+    {
+      "question": "Where is the queue_order index defined?",
+      "target": "schema.sql",
+      "top": "schema.sql",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 1154.0
+    },
+    {
+      "question": "Which test checks concurrentRequestsRespectCapacity?",
+      "target": "BookingTest.java",
+      "top": "BookingTest.java",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 1005.9
+    },
+    {
+      "question": "Where is the @DeleteMapping for bookings?",
+      "target": "WorkshopController.java",
+      "top": "WorkshopController.java",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 1053.3
+    },
+    {
+      "question": "Where is the SpringApplication entry point?",
+      "target": "SeatQueue.java",
+      "top": "SeatQueue.java",
+      "recall5": true,
+      "citation": true,
+      "answer": true,
+      "ms": 854.6
+    }
+  ]
+}
